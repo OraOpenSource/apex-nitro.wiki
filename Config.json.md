@@ -24,7 +24,9 @@ The `config.json` file needs to be configured to your project needs. This is the
 ```
 
 ### Javascript Concatenation
-`javascriptConcatenation.enabled` : `true/false`, default `true`
+
+`javascriptConcatenation.enabled` : `boolean`, default `true`
 > Turns on and off the javascript concatenation feature.
+
 `javascriptConcatenation.finalName` : `string`, default `app`
-> Represents the name of the final file, after concatenation. Only applies if `javascriptConcatenation.enabled` is true.
+> Represents the name of the final file, after concatenation. Only applies if `javascriptConcatenation.enabled` is true. Will become `app.js` and `app.min.js`
